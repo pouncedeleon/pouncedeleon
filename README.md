@@ -31,12 +31,12 @@
 <p align="center"> <a href="https://github.com/Candiedwraith" target="_blank">ghost!!!!</a>
 <p align="center"> <a href="https://github.com/decayingcrow" target="_blank">davesprite!!!!</a> 
 <p align="center"> <a href="https://github.com/itoldyoudawg" target="_blank">jam!!!!</a>
-<p align="center"> <a href="https://github.com/criticallyapathetic" target="_blank">zenny zen zen (my child)!!!!</a>
+<p align="center"> <a href="https://github.com/criticallyapathetic" target="_blank">dirkling (my child)!!!!</a>
 <p align="center"> <a href="https://github.com/RAINBOWWHIPPER" target="_blank">system of bl33ding hearts!!!!</a>
 <p align="center"> <a href="https://github.com/SpikedSxdism" target="_blank">karkat!!!!</a>
 <p align="center"> <a href="https://github.com/hwobae" target="_blank">sirgil!!!!</a>
-<p align="center"> <a href="https://github.com/Pineappl3lov3r" target="_blank">dot/april/feferi (MEOWRAIL)!!!!</a>  
-<p align="center"> <a href="https://github.com/turntechDoghead" target="_blank">davey!!!!(THIRD MEOWRAIL wow.)</a>
+<p align="center"> <a href="https://github.com/Pineappl3lov3r" target="_blank">dot/april my MEOWRAIL!!!!</a>  
+<p align="center"> <a href="https://github.com/turntechDoghead" target="_blank">davey my SECOND MEOWRAIL, wow.</a>
 <p align="center"> <a href="https://github.com/dessertful" target="_blank">unicorn glitter dumpling (pawsome sal)</a>
 <p align="center"> <a href="https://github.com/watcherbittes" target="_blank">P33rin. lol.  stinky.</a>
 <p align="center"> <a href="https://github.com/d9gtier" target="_blank">stinky dog</a> 
