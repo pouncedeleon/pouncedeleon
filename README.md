@@ -31,15 +31,16 @@
 <p align="center"> <a href="https://github.com/Candiedwraith" target="_blank">ghost!!!!</a>
 <p align="center"> <a href="https://github.com/decayingcrow" target="_blank">davesprite!!!!</a> 
 <p align="center"> <a href="https://github.com/itoldyoudawg" target="_blank">jam!!!!</a>
-<p align="center"> <a href="https://github.com/criticallyapathetic" target="_blank">dirkling (my child)!!!!</a>
+<p align="center"> <a href="https://github.com/criticallyapathetic" target="_blank"> my child!!!!</a>
 <p align="center"> <a href="https://github.com/RAINBOWWHIPPER" target="_blank">system of bl33ding hearts!!!!</a>
 <p align="center"> <a href="https://github.com/SpikedSxdism" target="_blank">karkat!!!!</a>
-<p align="center"> <a href="https://github.com/hwobae" target="_blank">sirgil!!!!</a>
+<p align="center"> <a href="https://github.com/fleshsomnia" target="_blank">sirgil!!!!</a>
 <p align="center"> <a href="https://github.com/Pineappl3lov3r" target="_blank">dot/april my MEOWRAIL!!!!</a>  
-<p align="center"> <a href="https://github.com/turntechDoghead" target="_blank">davey my SECOND MEOWRAIL, wow.</a>
+<p align="center"> <a href="https://github.com/SwagDoghead" target="_blank">davey my SECOND MEOWRAIL, wow.</a>
 <p align="center"> <a href="https://github.com/dessertful" target="_blank">unicorn glitter dumpling (pawsome sal)</a>
 <p align="center"> <a href="https://github.com/watcherbittes" target="_blank">P33rin. lol.  stinky.</a>
-<p align="center"> <a href="https://github.com/d9gtier" target="_blank">stinky dog</a> 
+<p align="center"> <a href="https://github.com/ellsworId" target="_blank">stinky dog</a> 
+<p align="center"> <a href="https://github.com/pissprince7" target="_blank">micro penis my FOURTH??? MEOWRAIL??? where am i getting these guys</a>
   
 <p align="center"> <img src="https://file.garden/acvj9-ww3CLdG7n2/line-ume08.gif" width="200"/><br><br>
 
